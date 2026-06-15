@@ -1,0 +1,2 @@
+Caminhao;ABC-1234;200kg;80km;R$ 500.00
+Van;XYZ-9999;500kg;300km;R$ 2375.00

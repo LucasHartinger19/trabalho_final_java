@@ -1,0 +1,2 @@
+CAMINHAO;ABC-1234;Carlos;5000.0;6;Geral
+VAN;XYZ-9999;Joao;800.0;10.5;true
